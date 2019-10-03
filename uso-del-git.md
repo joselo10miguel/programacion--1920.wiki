@@ -1,5 +1,5 @@
 # conociendo uso del Git 
-## listado de comandos principales
+##listado de comandos principales
 * git clone [direccion del repositorio]clonar repositorios
 * git add . 
 * git commit -a -m "mensaje"
