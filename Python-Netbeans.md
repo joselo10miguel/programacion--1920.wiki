@@ -29,7 +29,7 @@ Adentramos en la pestaña Dowloans y seleccionamos el sistema operativo en este 
 
 
 
-# Netbeans
+# Java
 ## 1.Paso
 Adentramos al link
 
