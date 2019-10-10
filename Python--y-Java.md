@@ -34,5 +34,10 @@ Adentramos en la pestaña Dowloans y seleccionamos el sistema operativo en este 
 Adentramos al link
 ![Java](https://raw.githubusercontent.com/joselo10miguel/programacion--1920/master/Java%20instalacion%201.PNG)
 ## 2.Paso
+![Java](https://raw.githubusercontent.com/joselo10miguel/programacion--1920/master/Java%20instalacion%202.png)
+## 3.Paso
+![Java](https://raw.githubusercontent.com/joselo10miguel/programacion--1920/master/Java%20instalacion%203.png)
+## 4.Paso
+![Java](https://raw.githubusercontent.com/joselo10miguel/programacion--1920/master/Java%20instalacion%204.png)
 
 
